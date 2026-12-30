@@ -1,4 +1,4 @@
-const CACHE_NAME = "portal-bombeiro-v22";
+const CACHE_NAME = "portal-bombeiro-v23";
 
 const PRECACHE = [
   "./",
@@ -23,6 +23,7 @@ const PRECACHE = [
   "./assets/categories/formularios.jpg",
   "./assets/categories/sistemas.jpg",
   "./assets/systems/mais-gestao.jpg",
+  "./assets/systems/homologar-atestado.jpg",
   "./assets/systems/intramed.jpg",
   "./assets/systems/next.jpg",
   "./assets/systems/unicorp.jpg",

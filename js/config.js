@@ -52,7 +52,7 @@ export const PORTAL_CONFIG = {
     Sistemas: {
       title: "Sistemas",
       description:
-        "Checklist Med Mais (Mais Gestão), Intramed+, Nexti, Unicorp, Meu RH, Academia CCR, inspeção de extintores e links de credenciamento (SISCAER e nada consta).",
+        "Checklist Med Mais (Mais Gestão), Intramed+, Nexti, Unicorp, Meu RH, homologar atestado, Academia CCR, inspeção de extintores e links de credenciamento (SISCAER e nada consta).",
       image: "./assets/categories/sistemas.jpg"
     }
   }
