@@ -185,6 +185,7 @@ Substitua um por um:
 - NEXTI - PONTO ELETRÔNICO — coloque os links das lojas em `stores.apple` e `stores.android`
 - Unicop — link configurado
 - Meu RH — link configurado
+- Homologar atestado — link configurado
 - Academia CCR — link configurado
 
 Cada sistema tem o campo `access` em `js/links.js` com a orientação de primeiro acesso.

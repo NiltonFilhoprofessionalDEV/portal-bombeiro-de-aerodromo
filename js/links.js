@@ -233,6 +233,31 @@ export const PORTAL_RESOURCES = [
     featured: true
   },
   {
+    id: "sys-homologar-atestado",
+    title: "HOMOLOGAR ATESTADO",
+    description: "Portal RH da Med Mais para homologar atestado",
+    access:
+      "Abra o link oficial do Portal RH da Med Mais, faça login e envie o atestado para homologação. Use somente este endereço.",
+    category: "Sistemas",
+    type: "system",
+    icon: "🩺",
+    image: "./assets/systems/homologar-atestado.jpg",
+    url: "https://portal.medmais.com/portal/0101001/portalsolrh",
+    tags: [
+      "atestado",
+      "homologar",
+      "homologacao",
+      "rh",
+      "portal",
+      "medmais",
+      "med mais",
+      "sistema",
+      "saude",
+      "afastamento"
+    ],
+    featured: true
+  },
+  {
     id: "sys-academia",
     title: "ACADEMIA CCR",
     description: "Cursos e certificados",
